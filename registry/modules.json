@@ -1,0 +1,244 @@
+{
+  "version": "1.0.0",
+  "presets": [
+    {
+      "id": "minimal",
+      "name": "极简核心",
+      "description": "仅开启中文规范、上下文工程与高效工作流，上下文占用最低。",
+      "modules": ["core-efficiency"],
+      "rules": ["chinese-interaction", "performance-hygiene"]
+    },
+    {
+      "id": "fullstack",
+      "name": "全栈 Web",
+      "description": "面向 Web 前端、Node/TypeScript、DevTools 调试与 Firebase 部署。",
+      "modules": ["core-efficiency", "web-fullstack", "ai-agents"],
+      "rules": ["chinese-interaction", "performance-hygiene"]
+    },
+    {
+      "id": "mobile",
+      "name": "移动开发",
+      "description": "面向 Flutter、Dart 3 与 Android CLI 跨端移动应用开发。",
+      "modules": ["core-efficiency", "mobile-dev", "ai-agents"],
+      "rules": ["chinese-interaction", "performance-hygiene"]
+    },
+    {
+      "id": "data-ai",
+      "name": "数据与 AI",
+      "description": "面向 BigQuery、dbt/Dataform、机器学习与 Gemini/Agent 开发。",
+      "modules": ["core-efficiency", "data-cloud", "ai-agents"],
+      "rules": ["chinese-interaction", "performance-hygiene"]
+    },
+    {
+      "id": "research",
+      "name": "科研生信",
+      "description": "面向文献检索、生物数据库、化学信息学与 3D 结构可视化。",
+      "modules": ["core-efficiency", "science-research"],
+      "rules": ["chinese-interaction", "science-viz-priority"]
+    },
+    {
+      "id": "all",
+      "name": "全能模式",
+      "description": "启用全部 7 大领域模块（共 18 个精简聚合技能），适合全场景探索。",
+      "modules": [
+        "core-efficiency",
+        "web-fullstack",
+        "mobile-dev",
+        "ai-agents",
+        "data-cloud",
+        "science-research",
+        "creative-media"
+      ],
+      "rules": ["chinese-interaction", "performance-hygiene", "science-viz-priority"]
+    }
+  ],
+  "rules": [
+    {
+      "id": "chinese-interaction",
+      "name": "简体中文交互与工程规范",
+      "description": "强制使用清晰准确的简体中文回复与注释，保留品牌名与技术缩写英文原样。",
+      "file": "catalog/rules/chinese-interaction.md",
+      "replacesPlugins": ["chinese-toolkit"]
+    },
+    {
+      "id": "performance-hygiene",
+      "name": "高效批处理与上下文卫生规范",
+      "description": "优先并行读取与按需范围读取，避免大文件盲读与上下文冗余膨胀。",
+      "file": "catalog/rules/performance-hygiene.md",
+      "replacesPlugins": ["agy-fast"]
+    },
+    {
+      "id": "science-viz-priority",
+      "name": "科研 3D 交互可视化优先",
+      "description": "分子与蛋白结构可视化优先使用交互式 3D 查看器而非静态图片。",
+      "file": "catalog/rules/science-viz-priority.md",
+      "replacesPlugins": ["structural-biology"]
+    }
+  ],
+  "modules": [
+    {
+      "id": "core-efficiency",
+      "name": "核心效率与上下文工程",
+      "description": "上下文压缩、多智能体编排与全栈性能调优。",
+      "replacesPlugins": ["agentic-awesome-skills"],
+      "skills": [
+        {
+          "id": "omni-context-engineering",
+          "name": "上下文工程与压缩",
+          "description": "优化长会话上下文窗口、制定记忆压缩策略与项目规则配置。",
+          "dir": "catalog/skills/omni-context-engineering"
+        },
+        {
+          "id": "omni-multi-agent",
+          "name": "多智能体与性能调优",
+          "description": "多智能体任务分工、负载均衡与端到端应用性能剖析。",
+          "dir": "catalog/skills/omni-multi-agent"
+        }
+      ]
+    },
+    {
+      "id": "web-fullstack",
+      "name": "现代 Web 与全栈调试",
+      "description": "现代 Web 架构、Chrome DevTools 排障、LCP 优化与 Firebase 工作流。",
+      "replacesPlugins": ["modern-web-guidance-plugin", "chrome-devtools-plugin", "firebase"],
+      "skills": [
+        {
+          "id": "omni-modern-web",
+          "name": "现代 Web 与 LCP 优化",
+          "description": "现代前端最佳实践、Core Web Vitals 与 LCP 加载性能优化。",
+          "dir": "catalog/skills/omni-modern-web"
+        },
+        {
+          "id": "omni-devtools-debug",
+          "name": "DevTools 深度排障",
+          "description": "Chrome DevTools 内存泄漏分析、Cookie/认证排障与 a11y 无障碍审计。",
+          "dir": "catalog/skills/omni-devtools-debug"
+        },
+        {
+          "id": "omni-firebase-stack",
+          "name": "Firebase 全栈与安全规则",
+          "description": "Firebase Auth、Hosting、App Hosting、Firestore 安全规则设计与审计。",
+          "dir": "catalog/skills/omni-firebase-stack"
+        }
+      ]
+    },
+    {
+      "id": "mobile-dev",
+      "name": "移动端开发 (Flutter & Android)",
+      "description": "Flutter 分层架构、Dart 3 测试与 Android CLI / Compose 预览。",
+      "replacesPlugins": ["flutter", "android-cli-plugin"],
+      "skills": [
+        {
+          "id": "omni-flutter-arch",
+          "name": "Flutter 架构与布局路由",
+          "description": "Flutter 分层架构、响应式布局、go_router 声明式路由与国际化。",
+          "dir": "catalog/skills/omni-flutter-arch"
+        },
+        {
+          "id": "omni-flutter-testing",
+          "name": "Dart/Flutter 测试与静态分析",
+          "description": "Dart 单元测试、WidgetTester、Mockito、dart analyze 与模式匹配。",
+          "dir": "catalog/skills/omni-flutter-testing"
+        },
+        {
+          "id": "omni-android-cli",
+          "name": "Android CLI 与设备调试",
+          "description": "使用 android CLI 管理 AVD 模拟器、屏幕布局检查与 Compose 预览。",
+          "dir": "catalog/skills/omni-android-cli"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI 与 Agent 开发",
+      "description": "Gemini API 多模态/Live 流式开发与 Antigravity SDK 智能体构建。",
+      "replacesPlugins": ["gemini-api", "google-antigravity-sdk"],
+      "skills": [
+        {
+          "id": "omni-gemini-api",
+          "name": "Gemini API 全栈开发",
+          "description": "调用 Gemini API 进行文本、多模态、Live 实时流、结构化输出与媒体生成。",
+          "dir": "catalog/skills/omni-gemini-api"
+        },
+        {
+          "id": "omni-antigravity-sdk",
+          "name": "Antigravity SDK 与插件开发",
+          "description": "使用 Antigravity SDK 编排自主智能体及开发自定义插件/MCP App。",
+          "dir": "catalog/skills/omni-antigravity-sdk"
+        }
+      ]
+    },
+    {
+      "id": "data-cloud",
+      "name": "数据工程与云原生",
+      "description": "BigQuery、BigFrames、dbt/Dataform、ML 建模与 Airflow 编排。",
+      "replacesPlugins": ["data-agent-kit-plugin"],
+      "skills": [
+        {
+          "id": "omni-bigquery-elt",
+          "name": "BigQuery 与 ELT 管道",
+          "description": "BigQuery SQL、BigFrames、Dataform SQLX 与 dbt 模型构建及优化。",
+          "dir": "catalog/skills/omni-bigquery-elt"
+        },
+        {
+          "id": "omni-ml-analytics",
+          "name": "机器学习与数据分析",
+          "description": "分类、回归、聚类、时间序列预测、统计检验与模型评估标准流程。",
+          "dir": "catalog/skills/omni-ml-analytics"
+        },
+        {
+          "id": "omni-airflow-ops",
+          "name": "Airflow / Composer 运维",
+          "description": "Cloud Composer / MSAA DAG 编写、版本迁移与故障根因分析 (RCA)。",
+          "dir": "catalog/skills/omni-airflow-ops"
+        }
+      ]
+    },
+    {
+      "id": "science-research",
+      "name": "科研文献与生信化学",
+      "description": "科研文献检索、生物信息数据库查询与 RDKit 化学信息学工作流。",
+      "replacesPlugins": ["scientific-literature", "structural-biology", "genomics", "chemistry", "science-overview"],
+      "skills": [
+        {
+          "id": "omni-literature-search",
+          "name": "跨库科研文献检索",
+          "description": "检索 PubMed、arXiv、bioRxiv、Europe PMC、OpenAlex 与 ClinicalTrials。",
+          "dir": "catalog/skills/omni-literature-search"
+        },
+        {
+          "id": "omni-bio-databases",
+          "name": "生物与基因组数据库",
+          "description": "查询 UniProt、PDB、AlphaFold、ClinVar、gnomAD、Ensembl 与 STRING。",
+          "dir": "catalog/skills/omni-bio-databases"
+        },
+        {
+          "id": "omni-cheminformatics",
+          "name": "化学信息学与分子设计",
+          "description": "RDKit 理化性质计算、PubChem/ChEMBL 检索、构象生成与 QSAR 建模。",
+          "dir": "catalog/skills/omni-cheminformatics"
+        }
+      ]
+    },
+    {
+      "id": "creative-media",
+      "name": "创意内容与交互视觉",
+      "description": "社交媒体图文轮播设计与交互式可视化内容规范。",
+      "replacesPlugins": ["cy-carousel-plugin"],
+      "skills": [
+        {
+          "id": "omni-carousel-design",
+          "name": "AI 轮播信息图设计",
+          "description": "设计 1440x1920 社交媒体图文轮播卡片与结构化视觉叙事。",
+          "dir": "catalog/skills/omni-carousel-design"
+        },
+        {
+          "id": "omni-generative-ui",
+          "name": "交互式视觉组件指南",
+          "description": "构建轻量级、高可读性的内联交互图表、流程图与演示控件。",
+          "dir": "catalog/skills/omni-generative-ui"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "agy-omni",
+  "displayName": "AGY Omni Studio",
+  "version": "1.0.0",
+  "description": "All-in-one modular Antigravity plugin with an interactive control panel to toggle domain skills, rules, presets, and legacy plugin conflicts on demand.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "AGY Community",
+    "url": "https://github.com/agy-community/agy-omni"
+  },
+  "homepage": "https://github.com/agy-community/agy-omni",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agy-community/agy-omni"
+  },
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "modular",
+    "skills",
+    "control-panel",
+    "mcp-app",
+    "productivity"
+  ],
+  "suggestedPrompts": [
+    "打开 AGY Omni 模块控制面板",
+    "切换为全栈开发预设模式",
+    "检查当前上下文预算和冗余旧插件"
+  ]
+}
