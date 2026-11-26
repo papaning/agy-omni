@@ -39,7 +39,7 @@
     {
       "id": "all",
       "name": "全能模式",
-      "description": "启用全部 7 大领域模块（共 18 个精简聚合技能），适合全场景探索。",
+      "description": "启用全部 8 大领域模块（共 20 个精简聚合技能），适合全场景探索。",
       "modules": [
         "core-efficiency",
         "web-fullstack",
@@ -47,7 +47,8 @@
         "ai-agents",
         "data-cloud",
         "science-research",
-        "creative-media"
+        "creative-media",
+        "google-ai-perks"
       ],
       "rules": ["chinese-interaction", "performance-hygiene", "science-viz-priority"]
     }
@@ -237,6 +238,26 @@
           "name": "交互式视觉组件指南",
           "description": "构建轻量级、高可读性的内联交互图表、流程图与演示控件。",
           "dir": "catalog/skills/omni-generative-ui"
+        }
+      ]
+    },
+    {
+      "id": "google-ai-perks",
+      "name": "Google AI 会员工具箱",
+      "description": "整合 gflow-cli、gemini-cli、google-colab-cli、notebooklm-py 与 Jules 异步编程工作流。",
+      "replacesPlugins": [],
+      "skills": [
+        {
+          "id": "omni-google-ai-media",
+          "name": "Flow 影音与 NotebookLM",
+          "description": "通过 gflow-cli (Veo/Omni/Nano Banana) 与 notebooklm-py 生成音视频、播客与思维导图。",
+          "dir": "catalog/skills/omni-google-ai-media"
+        },
+        {
+          "id": "omni-google-cloud-cli",
+          "name": "Gemini CLI / Colab A100 / Jules",
+          "description": "使用 gemini-cli、google-colab-cli 临时 A100 算力与 Jules 异步编程代理。",
+          "dir": "catalog/skills/omni-google-cloud-cli"
         }
       ]
     }

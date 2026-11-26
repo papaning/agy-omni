@@ -155,5 +155,5 @@ test('MCP Server 协议握手、UI 资源与 open_control_panel 调用', async (
   assert.ok(uiRes.result.contents[0].text.includes('AGY Omni Studio'));
 
   const callRes = responses.find((r) => r.id === 4);
-  assert.ok(callRes.result.structuredContent.modules.length === 7);
+  assert.ok(callRes.result.structuredContent.modules.length === 8);
 });

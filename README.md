@@ -2,7 +2,7 @@
 
 一个**全新、独立、模块化、可开箱即用**的 Google Antigravity 全能整合插件。
 
-它通过**按需激活引擎 + 原生交互式 MCP App 控制面板**，将原本分散在 20+ 插件中的 150+ 冗余技能去重、重构为 **7 大领域模块（18 个高密度聚合技能）** 与 **3 条可独立开关的全局规则**，彻底解决多插件堆砌导致的上下文预算溢出、技能被截断与维护混乱问题。
+它通过**按需激活引擎 + 原生交互式 MCP App 控制面板**，将原本分散在 20+ 插件中的 150+ 冗余技能去重、重构为 **8 大领域模块（20 个高密度聚合技能）** 与 **3 条可独立开关的全局规则**，彻底解决多插件堆砌导致的上下文预算溢出、技能被截断与维护混乱问题。
 
 ---
 
@@ -32,7 +32,7 @@ flowchart LR
 
 ## 完整功能矩阵
 
-### 1. 七大领域模块（18 个聚合技能）
+### 1. 八大领域模块（20 个聚合技能）
 
 | 模块 | 包含技能 (`id`) | 核心能力覆盖 | 可替代旧插件 |
 | :--- | :--- | :--- | :--- |
@@ -43,6 +43,7 @@ flowchart LR
 | **数据工程与云原生** | `omni-bigquery-elt`<br>`omni-ml-analytics`<br>`omni-airflow-ops` | BigQuery SQL/BigFrames、Dataform/dbt、Schema 映射、ML 建模评估、Airflow DAG 与 RCA 排障 | `data-agent-kit-plugin` |
 | **科研文献与生信化学** | `omni-literature-search`<br>`omni-bio-databases`<br>`omni-cheminformatics` | PubMed/arXiv/bioRxiv/OpenAlex/ClinicalTrials、UniProt/PDB/AlphaFold/ClinVar/gnomAD、RDKit/ChEMBL/QSAR | `scientific-literature`<br>`structural-biology`<br>`genomics`<br>`chemistry` |
 | **创意内容与交互视觉** | `omni-carousel-design`<br>`omni-generative-ui` | `1440x1920` 社交媒体图文轮播设计、自包含交互式 HTML/SVG 组件 | `cy-carousel-plugin` |
+| **Google AI 会员工具箱** | `omni-google-ai-media`<br>`omni-google-cloud-cli` | `gflow-cli` (Veo/Omni/生图)、`notebooklm-py` 播客/脑图、`gemini-cli`、`google-colab-cli` (A100)、`jules` 异步编程 | - |
 
 ### 2. 三条可独立开关的全局规则
 
@@ -59,7 +60,7 @@ flowchart LR
 | `mobile` | **移动开发** | Flutter / Dart 3 与 Android 跨端应用开发 |
 | `data-ai` | **数据与 AI** | BigQuery、dbt/Dataform、ML 分析、Airflow 与 Gemini/Agent 开发 |
 | `research` | **科研生信** | 文献检索、生物/基因组数据库、RDKit 化学信息学与 3D 可视化 |
-| `all` | **全能模式** | 开启全部 7 大模块 18 项技能与 3 条规则 |
+| `all` | **全能模式** | 开启全部 8 大模块 20 项技能与 3 条规则 |
 
 ### 4. MCP 工具列表
 
