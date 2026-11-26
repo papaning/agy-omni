@@ -75,7 +75,7 @@ flowchart LR
 
 ### 1. 克隆并构建
 ```bash
-git clone https://github.com/ningjiucheng3-web/agy-omni.git
+git clone https://github.com/papaning/agy-omni.git
 cd agy-omni
 npm install
 npm run build:ui
